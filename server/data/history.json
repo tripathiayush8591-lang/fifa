@@ -1,0 +1,23 @@
+{
+  "BRA_ARG": { "teamA_wins": 36, "teamB_wins": 28, "draws": 11 },
+  "FRA_GER": { "teamA_wins": 15, "teamB_wins": 17, "draws": 8 },
+  "ENG_GER": { "teamA_wins": 14, "teamB_wins": 13, "draws": 7 },
+  "ESP_POR": { "teamA_wins": 18, "teamB_wins": 6, "draws": 16 },
+  "ITA_GER": { "teamA_wins": 15, "teamB_wins": 9, "draws": 13 },
+  "FRA_ITA": { "teamA_wins": 11, "teamB_wins": 18, "draws": 10 },
+  "BRA_FRA": { "teamA_wins": 7, "teamB_wins": 6, "draws": 4 },
+  "ARG_ENG": { "teamA_wins": 11, "teamB_wins": 22, "draws": 15 },
+  "NED_GER": { "teamA_wins": 12, "teamB_wins": 17, "draws": 17 },
+  "ESP_ITA": { "teamA_wins": 14, "teamB_wins": 11, "draws": 16 },
+  "ENG_FRA": { "teamA_wins": 17, "teamB_wins": 11, "draws": 5 },
+  "USA_MEX": { "teamA_wins": 24, "teamB_wins": 36, "draws": 17 },
+  "CAN_USA": { "teamA_wins": 10, "teamB_wins": 30, "draws": 12 },
+  "JPN_KOR": { "teamA_wins": 16, "teamB_wins": 42, "draws": 23 },
+  "BRA_URU": { "teamA_wins": 38, "teamB_wins": 21, "draws": 21 },
+  "ARG_URU": { "teamA_wins": 93, "teamB_wins": 59, "draws": 49 },
+  "COL_URU": { "teamA_wins": 12, "teamB_wins": 21, "draws": 13 },
+  "COL_BRA": { "teamA_wins": 4, "teamB_wins": 21, "draws": 11 },
+  "SEN_MAR": { "teamA_wins": 7, "teamB_wins": 17, "draws": 7 },
+  "BEL_NED": { "teamA_wins": 31, "teamB_wins": 56, "draws": 41 },
+  "CRO_FRA": { "teamA_wins": 1, "teamB_wins": 6, "draws": 2 }
+}
